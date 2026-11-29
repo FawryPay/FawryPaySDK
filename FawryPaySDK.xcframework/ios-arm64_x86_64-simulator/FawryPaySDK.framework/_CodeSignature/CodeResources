@@ -494,7 +494,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		OvIGHFNEiW54zrGL2myPkfV1Dts=
+		v2/XqXnibRiaWXIg8dZwhWhxzyE=
 		</data>
 		<key>InstallmentReceiptTableViewCell.nib</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4GA8vvQHA7b38Xyjm+P4fBQe6XU=
+		G20VhwyndO+pqL2aSfcO4zei25w=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -562,7 +562,7 @@
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3LasiiGXX3iKXwxjRQI9GyhebeM=
+		tEykFWMwmJlxRVJJflMVIuF0Yt8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1940,7 +1940,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y04Itzgb6VUUloVRKN3ugPhtRg2y08lED+B/fjDPrNg=
+			aJtfOQxPTi/JpbxvfjR68dHya1/i71UymaU7pcOuUCs=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -1975,7 +1975,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KLqiGK2qZVwe05BaN0sikIdlarkSrEYnLsySItmkbsw=
+			KvRRvI+qRkkFqDyc7+5A2WrSM0jK9MqCCTrq2Vhqch8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
