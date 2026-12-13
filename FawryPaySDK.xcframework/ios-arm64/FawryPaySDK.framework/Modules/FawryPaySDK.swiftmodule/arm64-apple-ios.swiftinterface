@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
-// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name FawryPaySDK
+// swift-module-flags: -target arm64-apple-ios15 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name FawryPaySDK
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import AVFoundation
 import AVKit
@@ -652,6 +652,15 @@ extension FawryPaySDK::OTPFieldView : UIKit::UITextFieldDelegate {
   required public init(from decoder: any Swift::Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift::Encoder) throws
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class FawryPayBusinessHelper : ObjectiveC::NSObject {
+  public class var sharedInstance: FawryPaySDK::FawryPayBusinessHelper! {
+    get
+  }
+  public var creditCardManager: FawryPaySDK::CreditCardManager?
+  public func launchFawryBusinessCreditCardSDK(on baseController: UIKit::UIViewController, isAnimating: Swift::Bool = true, customViewNib: Swift::String? = nil, customViewController: UIKit::UIViewController? = nil, launchModel: FawryPaySDK::FawryLaunchModel? = nil, baseURL: Swift::String? = nil, appLanguage: Swift::String? = nil, currency: Swift::String? = Currency.egp, enable3Ds: Swift::Bool = false, authCaptureModePayment: Swift::Bool = false, cairoBold: UIKit::UIFont? = nil, cairoSemiBold: UIKit::UIFont? = nil, cairoRegular: UIKit::UIFont? = nil, fawryProBold: UIKit::UIFont? = nil, completionBlock: @escaping FawryPaySDK::onCompletion, onPreCompletionHandler: @escaping FawryPaySDK::onPreCompletion, errorBlock: @escaping FawryPaySDK::onErrorHandler, onPaymentCompletedHandler: @escaping FawryPaySDK::onPaymentCompletedHandler, onErrorDetailedHandler: @escaping FawryPaySDK::onErrorDetailedHandler, onSuccessDetailedHandler: @escaping FawryPaySDK::onSuccessDetailedHandler, onPaymentCompletedDetailedHandler: @escaping FawryPaySDK::onPaymentCompletedDetailedHandler, onSuccessHandler: @escaping FawryPaySDK::onSuccessHandler)
+  public func launchCardManagerSDK(on baseController: UIKit::UIViewController, launchModel: FawryPaySDK::FawryLaunchModel? = nil, baseURL: Swift::String? = nil, appLanguage: Swift::String? = nil, currency: Swift::String? = Currency.egp, cairoBold: UIKit::UIFont? = nil, cairoSemiBold: UIKit::UIFont? = nil, cairoRegular: UIKit::UIFont? = nil, fawryProBold: UIKit::UIFont? = nil, enable3Ds: Swift::Bool = false, errorBlock: @escaping FawryPaySDK::onErrorHandler, onAddedNewCard: @escaping FawryPaySDK::onSuccessHandler, dismissBlock: @escaping FawryPaySDK::onDismissHandler)
+  @objc deinit
 }
 public protocol ScanEvents {
   mutating func onNumberRecognized(number: Swift::String, expiry: FawryPaySDK::Expiry?, cardImage: CoreGraphics::CGImage, numberBoundingBox: CoreFoundation::CGRect, expiryBoundingBox: CoreFoundation::CGRect?)

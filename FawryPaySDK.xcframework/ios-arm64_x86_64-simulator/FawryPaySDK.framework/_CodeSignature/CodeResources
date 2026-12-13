@@ -34,7 +34,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		7S4IihN125F960/c7FkBnCPYqN8=
+		dCd+CS9qLhQfLZigEzxHmNEr8cY=
 		</data>
 		<key>AvailablePaymentMethodsTableViewCell.nib</key>
 		<data>
@@ -486,7 +486,7 @@
 		</data>
 		<key>Headers/FawryPaySDK-Swift.h</key>
 		<data>
-		4LFoLUyWHw+kqR71o2VvYHaJcZc=
+		SceVYacBJT/6bPHFV13b95TkjSo=
 		</data>
 		<key>Headers/FawryPaySDK.h</key>
 		<data>
@@ -494,7 +494,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		v2/XqXnibRiaWXIg8dZwhWhxzyE=
+		v4DdOoqk8KvJF01Xsne6nAJbg8M=
 		</data>
 		<key>InstallmentReceiptTableViewCell.nib</key>
 		<data>
@@ -526,43 +526,43 @@
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		dr7/x+Usy3CglsIVV9meeehuLGY=
+		OKpI53wcY+JxWCGG20VL38QBXXY=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		R4zVLnMlJAkxGp7rgiw2oi+mQIU=
+		QdiGvCM9UXjO7RJFXFl+0xf7vsU=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		nRNL1qhpHH6EVZEgHhh+glBZr2s=
+		MVU+0unQNJfGP3A+hg8TyA7fY2Y=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		R4zVLnMlJAkxGp7rgiw2oi+mQIU=
+		QdiGvCM9UXjO7RJFXFl+0xf7vsU=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		G20VhwyndO+pqL2aSfcO4zei25w=
+		LMXnExei+qzEwEBR/rogh+Q1rB4=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		dr7/x+Usy3CglsIVV9meeehuLGY=
+		OKpI53wcY+JxWCGG20VL38QBXXY=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		efKxxMPrnvoQuPeoki3a1Hr0ovo=
+		DGtTGAwCpAEnkAG4jnn52mdScQA=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6K6lKnfiIxjK2DYTigEg+ozJzqU=
+		+ELNJVMgT32/5GaZcgmqrofcrZI=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		efKxxMPrnvoQuPeoki3a1Hr0ovo=
+		DGtTGAwCpAEnkAG4jnn52mdScQA=
 		</data>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tEykFWMwmJlxRVJJflMVIuF0Yt8=
+		q4R2BUujvIQ8iKYe14eQTIZYTGY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1058,7 +1058,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b88ZgRY2B8EuQaZTVC37pHYWO71r5/GSTKOqfDinUxc=
+			EsUIEZOelrvL+x7MGBNqQ/OnhKN3xcXel2LBGPLmSoc=
 			</data>
 		</dict>
 		<key>AvailablePaymentMethodsTableViewCell.nib</key>
@@ -1849,7 +1849,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wbA5v2I4P1gikI2OMlzV28NtazXVTZEOyA9qp6LNRUM=
+			MXgUdQFYOYR++JaZUYvLW8art68Xj2ZXrBJDx459Nak=
 			</data>
 		</dict>
 		<key>Headers/FawryPaySDK.h</key>
@@ -1912,70 +1912,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nOiUcs2F+0G3oPLoRcaUm1QFJegcFCPy8+vRtwbWvnE=
+			7szocDdOxejCqDvvvmvsqeni6uaBJqi78eoDFrzZMzk=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ur/VHpaCFQHXuYQtjEuhRShFXn8UOo6mt4sIQVsz5zo=
+			wtfLxW3Vbw5Gc8cRG5BJfAZxN8dPAaknF4iYFKqR3/U=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CGL5Yedqd1n7kEu2MhRK5KA5ttPH58WgA9iSKKwrNEI=
+			ZVa1K7ighgfP8D6AyXVtWhcCyNZHIEv+7Ry05gF3ErA=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ur/VHpaCFQHXuYQtjEuhRShFXn8UOo6mt4sIQVsz5zo=
+			wtfLxW3Vbw5Gc8cRG5BJfAZxN8dPAaknF4iYFKqR3/U=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aJtfOQxPTi/JpbxvfjR68dHya1/i71UymaU7pcOuUCs=
+			CdY3qRn1X+6d+Zus/hfDbDUpTv9aMdBmjXyInCA0i98=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nOiUcs2F+0G3oPLoRcaUm1QFJegcFCPy8+vRtwbWvnE=
+			7szocDdOxejCqDvvvmvsqeni6uaBJqi78eoDFrzZMzk=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			89ibvrr98xENAdAmHthXKJ7fufvx9lhtQgHiC0v1B/Q=
+			SpKbf+JS+vOYLPHkGBxCbLRK5bFJrnsGu4PSe6jZF74=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aOwEQC9J2xflcBVxJVsAtj4JJWaPz8Z+orDXOcH5vjQ=
+			9WO+uw26+jecoZRY/auO7gyhekl3O+KRoCLLzYec22U=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			89ibvrr98xENAdAmHthXKJ7fufvx9lhtQgHiC0v1B/Q=
+			SpKbf+JS+vOYLPHkGBxCbLRK5bFJrnsGu4PSe6jZF74=
 			</data>
 		</dict>
 		<key>Modules/FawryPaySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KvRRvI+qRkkFqDyc7+5A2WrSM0jK9MqCCTrq2Vhqch8=
+			kSMekvRmjj7RrF1cK0nzZvZ1womLlcYXj95AsQi9NQU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

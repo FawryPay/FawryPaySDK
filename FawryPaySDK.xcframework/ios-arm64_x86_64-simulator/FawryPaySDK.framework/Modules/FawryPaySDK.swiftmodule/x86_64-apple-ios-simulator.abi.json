@@ -30706,6 +30706,892 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FawryPaySDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FawryPayBusinessHelper",
+        "printedName": "FawryPayBusinessHelper",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sharedInstance",
+            "printedName": "sharedInstance",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "FawryPaySDK.FawryPayBusinessHelper?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FawryPayBusinessHelper",
+                    "printedName": "FawryPaySDK.FawryPayBusinessHelper",
+                    "usr": "c:@M@FawryPaySDK@objc(cs)FawryPayBusinessHelper"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11FawryPaySDK0aB14BusinessHelperC14sharedInstanceACSgvpZ",
+            "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC14sharedInstanceACSgvpZ",
+            "moduleName": "FawryPaySDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "FawryPaySDK.FawryPayBusinessHelper?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawryPayBusinessHelper",
+                        "printedName": "FawryPaySDK.FawryPayBusinessHelper",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)FawryPayBusinessHelper"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11FawryPaySDK0aB14BusinessHelperC14sharedInstanceACSgvgZ",
+                "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC14sharedInstanceACSgvgZ",
+                "moduleName": "FawryPaySDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "creditCardManager",
+            "printedName": "creditCardManager",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FawryPaySDK.CreditCardManager?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CreditCardManager",
+                    "printedName": "FawryPaySDK.CreditCardManager",
+                    "usr": "c:@M@FawryPaySDK@objc(cs)CreditCardManager"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvp",
+            "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvp",
+            "moduleName": "FawryPaySDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.CreditCardManager?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CreditCardManager",
+                        "printedName": "FawryPaySDK.CreditCardManager",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)CreditCardManager"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvg",
+                "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvg",
+                "moduleName": "FawryPaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.CreditCardManager?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CreditCardManager",
+                        "printedName": "FawryPaySDK.CreditCardManager",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)CreditCardManager"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvs",
+                "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvs",
+                "moduleName": "FawryPaySDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvM",
+                "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC17creditCardManagerAA06CreditgH0CSgvM",
+                "moduleName": "FawryPaySDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "launchFawryBusinessCreditCardSDK",
+            "printedName": "launchFawryBusinessCreditCardSDK(on:isAnimating:customViewNib:customViewController:launchModel:baseURL:appLanguage:currency:enable3Ds:authCaptureModePayment:cairoBold:cairoSemiBold:cairoRegular:fawryProBold:completionBlock:onPreCompletionHandler:errorBlock:onPaymentCompletedHandler:onErrorDetailedHandler:onSuccessDetailedHandler:onPaymentCompletedDetailedHandler:onSuccessHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIViewController",
+                    "printedName": "UIKit.UIViewController",
+                    "usr": "c:objc(cs)UIViewController"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FawryPaySDK.FawryLaunchModel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FawryLaunchModel",
+                    "printedName": "FawryPaySDK.FawryLaunchModel",
+                    "usr": "s:11FawryPaySDK0A11LaunchModelC"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FawryPaySDK.FawrySDKStatusCode?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.FawrySDKStatusCode?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawrySDKStatusCode",
+                        "printedName": "FawryPaySDK.FawrySDKStatusCode",
+                        "usr": "s:11FawryPaySDK0A13SDKStatusCodeO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FawryPaySDK.FawryError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.FawryError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawryError",
+                        "printedName": "FawryPaySDK.FawryError",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)FawryError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FawryPaySDK.FawryError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.FawryError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawryError",
+                        "printedName": "FawryPaySDK.FawryError",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)FawryError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FawryPaySDK.FawryError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.FawryError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawryError",
+                        "printedName": "FawryPaySDK.FawryError",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)FawryError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11FawryPaySDK0aB14BusinessHelperC06launchad10CreditCardC02on11isAnimating13customViewNib0lM10Controller0F5Model7baseURL11appLanguage8currency9enable3Ds22authCaptureModePayment9cairoBold13cairoSemiBold12cairoRegular12fawryProBold15completionBlock0I20PreCompletionHandler10errorBlock0I23PaymentCompletedHandler0I20ErrorDetailedHandler0I22SuccessDetailedHandler0I31PaymentCompletedDetailedHandler0I14SuccessHandlerySo06UIViewO0C_SbSSSgA0_SgAA0a6LaunchP0CSgA1_A1_A1_S2bSo6UIFontCSgA8_A8_A8_yAA0A13SDKStatusCodeOSgcyAA0A5ErrorCSgcyA14_cyypSgcyA14_cyA15_cyA15_cyA15_ctF",
+            "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC06launchad10CreditCardC02on11isAnimating13customViewNib0lM10Controller0F5Model7baseURL11appLanguage8currency9enable3Ds22authCaptureModePayment9cairoBold13cairoSemiBold12cairoRegular12fawryProBold15completionBlock0I20PreCompletionHandler10errorBlock0I23PaymentCompletedHandler0I20ErrorDetailedHandler0I22SuccessDetailedHandler0I31PaymentCompletedDetailedHandler0I14SuccessHandlerySo06UIViewO0C_SbSSSgA0_SgAA0a6LaunchP0CSgA1_A1_A1_S2bSo6UIFontCSgA8_A8_A8_yAA0A13SDKStatusCodeOSgcyAA0A5ErrorCSgcyA14_cyypSgcyA14_cyA15_cyA15_cyA15_ctF",
+            "moduleName": "FawryPaySDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "launchCardManagerSDK",
+            "printedName": "launchCardManagerSDK(on:launchModel:baseURL:appLanguage:currency:cairoBold:cairoSemiBold:cairoRegular:fawryProBold:enable3Ds:errorBlock:onAddedNewCard:dismissBlock:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FawryPaySDK.FawryLaunchModel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FawryLaunchModel",
+                    "printedName": "FawryPaySDK.FawryLaunchModel",
+                    "usr": "s:11FawryPaySDK0A11LaunchModelC"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FawryPaySDK.FawryError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FawryPaySDK.FawryError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FawryError",
+                        "printedName": "FawryPaySDK.FawryError",
+                        "usr": "c:@M@FawryPaySDK@objc(cs)FawryError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11FawryPaySDK0aB14BusinessHelperC017launchCardManagerC02on0F5Model7baseURL11appLanguage8currency9cairoBold0p4SemiQ00P7Regular08fawryProQ09enable3Ds10errorBlock0i8AddedNewG007dismissY0ySo16UIViewControllerC_AA0a6LaunchJ0CSgSSSgA2WSo6UIFontCSgA3ZSbyAA0A5ErrorCSgcyypSgcyyctF",
+            "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC017launchCardManagerC02on0F5Model7baseURL11appLanguage8currency9cairoBold0p4SemiQ00P7Regular08fawryProQ09enable3Ds10errorBlock0i8AddedNewG007dismissY0ySo16UIViewControllerC_AA0a6LaunchJ0CSgSSSgA2WSo6UIFontCSgA3ZSbyAA0A5ErrorCSgcyypSgcyyctF",
+            "moduleName": "FawryPaySDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@FawryPaySDK@objc(cs)FawryPayBusinessHelper",
+        "mangledName": "$s11FawryPaySDK0aB14BusinessHelperC",
+        "moduleName": "FawryPaySDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -103659,6 +104545,34 @@
       "value": "\"#FFFFFF\""
     },
     {
+      "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/FrameworkHelper\/FawryBusinessTarget\/FawryPayBusinessHelper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2290,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/FrameworkHelper\/FawryBusinessTarget\/FawryPayBusinessHelper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2858,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/FrameworkHelper\/FawryBusinessTarget\/FawryPayBusinessHelper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2945,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/FrameworkHelper\/FawryBusinessTarget\/FawryPayBusinessHelper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7027,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/Receipt\/cellsReceipt\/saveReceiptCell\/SaveReceiptCellViewModel.swift",
       "kind": "StringLiteral",
       "offset": 319,
@@ -104501,7 +105415,7 @@
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/DataLayers\/APIServices\/APIManager.swift",
       "kind": "Dictionary",
-      "offset": 10965,
+      "offset": 10465,
       "length": 3,
       "value": "[]"
     },
@@ -104781,49 +105695,49 @@
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 10989,
+      "offset": 10969,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 12735,
+      "offset": 12715,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 13207,
+      "offset": 13187,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 13689,
+      "offset": 13669,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 14536,
+      "offset": 14516,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 16030,
+      "offset": 16010,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/sameh\/Documents\/fawrypayRevamped\/FawryPaySDK\/Core\/Presentation\/PaymentDetails\/Coordinator \/FPPaymentDetailsCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 17249,
+      "offset": 17229,
       "length": 3,
       "value": "0.0"
     },
